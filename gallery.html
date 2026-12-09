@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — Gamers Lounge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo">Gamers<span>Lounge</span></a>
+    <nav>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="videos.html">Videos</a></li>
+        <li><a href="articles.html">Articles</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-head container">
+    <h1>Gallery</h1>
+    <p>Kumpulan screenshot dan momen dari berbagai game.</p>
+  </div>
+
+  <section style="padding-top:20px">
+    <div class="container">
+
+      <div class="gallery-grid">
+
+        <figure class="gallery-item" data-title="Sekiro: Shadows Die Twice" data-caption="Wolf melompat menyerang lawan di atas jembatan, dikelilingi daun momiji merah yang berguguran.">
+          <img src="assets/images/Sekiro.jpeg" alt="Sekiro: Shadows Die Twice">
+          <figcaption>Sekiro</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Sekiro: Shadows Die Twice" data-caption="Isshin, Sang Santo Pedang, menyerang dengan tombak dan petir. Duel yang jadi salah satu momen paling diingat di game ini.">
+          <img src="assets/images/Isshin.jpeg" alt="Sekiro: Shadows Die Twice">
+          <figcaption>Isshin, Sword Saint</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Elden Ring" data-caption="Menunggang kuda melintasi medan terbuka yang suram sambil menghadapi musuh di sekitar.">
+          <img src="assets/images/EldenRing.jpg" alt="Elden Ring">
+          <figcaption>Elden Ring</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Elden Ring" data-caption="Erdtree yang bersinar di kejauhan, menjulang di atas reruntuhan Lands Between.">
+          <img src="assets/images/ErdTree.jpeg" alt="Elden Ring">
+          <figcaption>Erdtree</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Red Dead Redemption 2" data-caption="Arthur Morgan menunggang kuda dengan latar cahaya senja khas Wild West.">
+          <img src="assets/images/Arthur.jpeg" alt="Red Dead Redemption 2" style="object-position:center 30%">
+          <figcaption>Arthur Morgan</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Resident Evil 4" data-caption="Leon S. Kennedy menyusuri bangunan kayu yang gelap dan berantakan di desa terpencil.">
+          <img src="assets/images/Gameplay.jpeg" alt="Resident Evil 4">
+          <figcaption>Resident Evil 4</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Monster Hunter Wilds" data-caption="Seorang Hunter berhadapan dengan sekawanan monster besar di dataran yang gersang.">
+          <img src="assets/images/MonHunWilds.jpeg" alt="Monster Hunter Wilds">
+          <figcaption>Monster Hunter Wilds</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Persona 3 Reload" data-caption="Layar pertarungan berbasis giliran: pilih serangan, Persona, atau item untuk tiap anggota tim.">
+          <img src="assets/images/Combat.jpeg" alt="Persona 3 Reload">
+          <figcaption>Persona 3 Reload</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Persona 3 Reload" data-caption="Anggota SEES beraksi bersama dalam artwork Persona 3 Reload, lengkap dengan anjing Koromaru.">
+          <img src="assets/images/TeamUp.jpeg" alt="Persona 3 Reload">
+          <figcaption>P3R Team Up</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-title="Monster Hunter Wilds" data-caption="Hunter bersiap menghadapi monster raksasa di tengah padang rumput luas.">
+          <img src="assets/images/Dragon.jpeg" alt="Monster Hunter Wilds">
+          <figcaption>MH Wilds Monster</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== MODAL GALLERY ===================== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Tutup">&times;</button>
+    <div class="modal-thumb"><img id="modalImg" alt=""></div>
+    <h3 id="modalTitle">Judul Game</h3>
+    <p class="muted" id="modalCaption">Caption gambar akan muncul di sini.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <span class="logo">Gamers<span style="color:var(--accent)">Lounge</span></span>
+    <p>Gaming Information &amp; Showcase Website</p>
+    <small>&copy; 2026 Gamers Lounge. Dibuat untuk tugas kuliah, bukan situs resmi. Nama dan materi game adalah milik pemegang hak masing-masing.</small>
+    <p><a href="sitemap.html">Sitemap</a></p>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js?v=3"></script>
+</body>
+</html>
