@@ -450,3 +450,16 @@ footer a:hover { color: var(--accent); }
 }
 .page-head h1 { font-size: 2.2rem; }
 .page-head p { color: var(--muted); max-width: 540px; margin: 0 auto; }
+
+/* PETA SITUS (index.html) */
+html { scroll-padding-top: 90px; } 
+
+.sitemap-desc { color: var(--muted); margin: -16px 0 28px; }
+.sitemap-card { padding: 24px 28px; }
+.sitemap-card h3 { font-size: 1.25rem; margin-bottom: 12px; }
+.sitemap-card h3 a { color: var(--accent); }
+.sitemap-card h3 a:hover { text-decoration: underline; }
+.sitemap-card li { margin: 6px 0; }
+.sitemap-card li a { color: var(--muted); font-size: 0.95rem; transition: color 0.2s; }
+.sitemap-card li a::before { content: "› "; color: var(--accent); }
+.sitemap-card li a:hover { color: var(--text); }
